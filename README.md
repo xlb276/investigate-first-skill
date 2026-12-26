@@ -54,4 +54,4 @@ investigate-first/
 
 ## 许可
 
-未附 LICENSE。如需复用请自行协商；欢迎 PR。
+MITNC-1.1 License。
